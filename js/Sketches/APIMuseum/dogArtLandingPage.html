@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome Kit -->
+    <script src="https://kit.fontawesome.com/194976a1d5.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.js"></script>
+
+    <title>Projects - Dog Museum :3</title>
+
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="stylesheet" href="../../../css/projects.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="primary">
+            <ul>
+                <span>Daisy Warren</span>
+                <a href="../../../index.html">Home</a>
+                <a href="../../../WebsiteAboutMe.html">About</a>
+            </ul>
+            <div class="dropdown">
+                <button id="DTButton" class="dropbtn"> Design & Tech </button>
+                <div class="dropdown-content">
+                    <a href="../../../VisDev/VisDev_VisDev.html">
+                        <button id="VDButton">Vis Dev</button>
+                    </a>
+                    <a href="../../../FineArts/FineArts.html">
+                        <button id="FAButton">Fine Art</button>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="projectWindow">
+        <h1>Dog Museum U・ᴥ・U</h1>
+        
+        
+        <div id="description">
+            <p>What kind of art would your dog like? A great place for you to see what you can hang up at a viewing height for your dog based on your pup's preferences!</p>
+        </div>
+
+        <section>
+            <form id="dogInfoForm">
+            <label for="breed">What does your dog look like? (Ex: Cow, Dog, Cat, Flower):</label>
+            <input type="text" id="breed" name="breed" required>
+            <br>
+            <label for="color">How old is your dog?:</label>
+            <input type="text" id="color" name="color" required>
+            <br>
+            <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <div>
+            <h2 id="artTitle"></h2>
+            <img id="imageContainer" alt="Dog Art" height="500px">
+        </div>
+    </div>
+
+    <script src="../../../js/dogMuseum/dogMuseum.js"></script>
+
+
+    <footer>
+        <div class="icons">
+            <a href="https://www.github.com/dzyy3"><i class="fa fa-github fa-2xl" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/hidaisy_here/"><i class="fa-brands fa-instagram fa-2xl" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/daisy-warrenm/"><i class="fa-brands fa-linkedin fa-2xl" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+</body>
+</html>

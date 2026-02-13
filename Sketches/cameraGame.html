@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera Game</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <link rel="stylesheet" href="../js/cameraGame/oscSound/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #1a1a1a;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        #cameraGame-container {
+            display: flex;
+            justify-content: center;
+        }
+        .game-info {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            max-width: 250px;
+        }
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #87CEEB;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-link">← Back to Portfolio</a>
+    
+    <div id="cameraGame-container"></div>
+    
+    <div class="game-info">
+        <strong>Camera Game</strong><br>
+        A game exploring language barriers<br>
+        using face tracking<br>
+        <em>Allow camera access to play</em>
+    </div>
+
+    <!-- Load camera game dependencies -->
+    <script src="../js/cameraGame/oscSound/clm.js"></script>
+    <script src="../js/cameraGame/oscSound/clmTracker.js"></script>
+    <script src="../js/cameraGame/oscSound/lipPatterns.js"></script>
+    <script src="../js/cameraGame/oscSound/player.js"></script>
+    
+    <!-- Load main game script -->
+    <script src="../js/cameraGame/oscSound/sketch.js"></script>
+</body>
+</html>
